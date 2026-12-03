@@ -1,0 +1,4 @@
+age_group,total_samples,actual_positives,actual_negatives,TP,FP,TN,FN
+Under 30,1582,278,1304,53,28,1276,225
+30–49,8924,893,8031,139,64,7967,754
+50+,3058,415,2643,85,59,2584,330

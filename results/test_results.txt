@@ -1,0 +1,15 @@
+test_counts_intervals_and_comparisons (test_statistics.DatasetModelTests.test_counts_intervals_and_comparisons) ... ok
+test_data_split_and_features (test_statistics.DatasetModelTests.test_data_split_and_features) ... ok
+test_training_only_preprocessing (test_statistics.DatasetModelTests.test_training_only_preprocessing) ... ok
+test_empty_group_is_undefined (test_statistics.IntervalTests.test_empty_group_is_undefined) ... ok
+test_invalid_and_zero_counts (test_statistics.IntervalTests.test_invalid_and_zero_counts) ... ok
+test_newcombe_independent_statsmodels (test_statistics.IntervalTests.test_newcombe_independent_statsmodels) ... ok
+test_newcombe_properties (test_statistics.IntervalTests.test_newcombe_properties) ... ok
+test_reference_cases_and_vectorization (test_statistics.IntervalTests.test_reference_cases_and_vectorization) ... ok
+test_binomial_pmf_coverage (test_statistics.SimulationTests.test_binomial_pmf_coverage) ... ok
+test_shape_reproducibility_and_shared_draws (test_statistics.SimulationTests.test_shape_reproducibility_and_shared_draws) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.895s
+
+OK
